@@ -1,0 +1,14 @@
+{
+  "name": "kafka-retry-filter-parsed-value",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node probe.mjs" },
+  "dependencies": {
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3",
+    "@nestjs/microservices": "12.6.3",
+    "kafkajs": "2.2.4",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2"
+  }
+}
