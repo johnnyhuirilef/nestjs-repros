@@ -1,0 +1,16 @@
+{
+  "name": "storage-list-prefix-dot-segment",
+  "private": true,
+  "type": "module",
+  "description": "@nestjs/storage list() rejects a prefix whose last segment is \".\" or \"..\", although valid keys start with it",
+  "scripts": {
+    "repro": "node src/repro.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3",
+    "@nestjs/storage": "0.0.5",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2"
+  }
+}
