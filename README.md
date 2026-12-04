@@ -95,6 +95,7 @@ When there is no issue, the link goes to the pull request that fixed it.
 | [`outbox-publish-crash-loop`](./outbox-publish-crash-loop) | `@nestjs/outbox` | [outbox#106](https://github.com/nestjs/outbox/issues/106) | A message whose publish kills the relay process (e.g., an OOM kill) never uses up an attempt, so it is claimed again forever, never dead-lettered, and later messages with the same `key` are never published |
 | [`authorization-get-user-this`](./authorization-get-user-this) | `@nestjs/authorization` | [authorization#51](https://github.com/nestjs/authorization/issues/51) | A `getUser` method that uses `this` fails with 500 when the options come from a `useClass` factory, because the guard calls it without its object |
 | [`authorization-resolve-reference-can`](./authorization-resolve-reference-can) | `@nestjs/authorization` | [authorization#58](https://github.com/nestjs/authorization/issues/58) | A `@Can()` on a federation `@ResolveReference()` is not enforced without `fieldResolverEnhancers: ['guards']`, and the startup check does not report it |
+| [`graphql-default-value-graphql-17`](./graphql-default-value-graphql-17) | `@nestjs/graphql` | [graphql#4281](https://github.com/nestjs/graphql/issues/4281) | On graphql 17, a resolver that changes an array or object default in place changes it for every later request, because graphql 17 keeps the first default it reads |
 
 ## Adding a reproduction
 
