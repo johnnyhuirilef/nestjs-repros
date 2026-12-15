@@ -96,6 +96,7 @@ When there is no issue, the link goes to the pull request that fixed it.
 | [`authorization-get-user-this`](./authorization-get-user-this) | `@nestjs/authorization` | [authorization#51](https://github.com/nestjs/authorization/issues/51) | A `getUser` method that uses `this` fails with 500 when the options come from a `useClass` factory, because the guard calls it without its object |
 | [`authorization-resolve-reference-can`](./authorization-resolve-reference-can) | `@nestjs/authorization` | [authorization#58](https://github.com/nestjs/authorization/issues/58) | A `@Can()` on a federation `@ResolveReference()` is not enforced without `fieldResolverEnhancers: ['guards']`, and the startup check does not report it |
 | [`graphql-default-value-graphql-17`](./graphql-default-value-graphql-17) | `@nestjs/graphql` | [graphql#4281](https://github.com/nestjs/graphql/issues/4281) | On graphql 17, a resolver that changes an array or object default in place changes it for every later request, because graphql 17 keeps the first default it reads |
+| [`throttler-skip-throttle-true`](./throttler-skip-throttle-true) | `@nestjs/throttler` | [throttler#2767](https://github.com/nestjs/throttler/issues/2767) | `@SkipThrottle(true)`, shown in the README, leaves the route throttled, and `@SkipThrottle(false)` does not throttle a route again in a controller with `@SkipThrottle()`, because the decorator only reads the keys of an object |
 
 ## Adding a reproduction
 
