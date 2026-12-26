@@ -40,6 +40,7 @@ When a reproduction needs a database or a broker, it has its own
 | [`kafka-retry-filter-parsed-value`](./kafka-retry-filter-parsed-value) | [docs.nestjs.com#3821](https://github.com/nestjs/docs.nestjs.com/issues/3821) | The `KafkaMaxRetryExceptionFilter` example of the Kafka docs cannot republish a message whose value, key or a header reads as JSON, because `getMessage()` returns the message after `KafkaParser` parsed it and kafkajs throws `ERR_INVALID_ARG_TYPE`, so the message is redelivered again and again and `retry-count` is never set |
 | [`webhooks-failing-since-same-batch`](./webhooks-failing-since-same-batch) | [nestjs/webhooks#42](https://github.com/nestjs/webhooks/issues/42) | In `@nestjs/webhooks`, a success does not reset the failure clock of an endpoint when a failure to the same endpoint came first in the same worker batch, so a healthy endpoint can be disabled as `failing` |
 | [`idempotency-multipart-fingerprint`](./idempotency-multipart-fingerprint) | [nestjs/docs.nestjs.com#3645](https://github.com/nestjs/docs.nestjs.com/pull/3645) | In `@nestjs/idempotency`, the fingerprint does not include a multipart body, so a reused key with a different file replays the first response instead of a 422 |
+| [`integration-sum-rpc-async-port`](./integration-sum-rpc-async-port) | [#19069](https://github.com/nestjs/nest/issues/19069) | The integration spec `sum-rpc-async` picks a random TCP port that can be one of the ports the CI containers publish, and then fails with `EADDRINUSE` |
 
 ## Other packages
 
